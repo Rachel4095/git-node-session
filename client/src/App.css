@@ -1,0 +1,162 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.Navbar{
+  background-color: black;
+  color: rgb(255, 255, 255);
+  border-bottom: black;
+  border-bottom-width: 30px;
+}
+.nav-links a{
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: var(--font-family);
+  font-weight: normal;
+  background: var(--surface-ground);
+  color: var(--text-color);
+  padding: 1rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+
+
+
+
+
+.navbar-container {
+  background-color: white;
+  border-bottom: 1px solid #ccc;
+  padding: 0.5rem 1.5rem;
+  font-family:'Assistant', sans-serif;
+  direction: rtl;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-right {
+  display: flex;
+  gap: 2rem;
+
+}
+
+.nav-link {
+  position: relative;
+  font-size: 1.3rem;
+  color: #333;
+  text-decoration: none;
+  font-weight: 700;
+  padding-bottom: 4px;
+  transition: all 0.3s ease;
+}
+
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 0%;
+  height: 2px;
+  background-color: black;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.icon-button {
+  margin-left: 0.8rem;
+}
+
+
+.promo-bar {
+  background-color: black;
+  color: white;
+  padding: 1.7rem;
+  font-size: 1rem;
+  font-family: "Roboto", "narkisblock", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  position: relative;
+  height: 40px;
+  overflow: hidden;
+  direction: rtl;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.slide-text {
+  position: absolute;
+  animation: slideInOut 6s ease-in-out forwards;
+  white-space: nowrap;
+}
+
+
+@keyframes slideInOut {
+  0% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  15% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  85% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+}
+
+
